@@ -1,0 +1,106 @@
+
+type,title,director,cast,country,release_year,rating,duration,listed_in
+Movie,RRR,S. S. Rajamouli,Ram Charan,India,2022,UA,182 min,Action
+Movie,3 Idiots,Rajkumar Hirani,Aamir Khan,India,2009,U/A,170 min,Comedy
+Movie,KGF,Prashanth Neel,Yash,India,2018,UA,156 min,Action
+Movie,Dangal,Nitesh Tiwari,Aamir Khan,India,2016,U,161 min,Sports
+Movie,Bahubali,S. S. Rajamouli,Prabhas,India,2015,UA,159 min,Action
+TV Show,Stranger Things,Duffer Brothers,Millie Bobby Brown,USA,2016,TV-14,4 Seasons,Sci-Fi
+TV Show,Money Heist,Alex Pina,Alvaro Morte,Spain,2017,TV-MA,5 Seasons,Crime
+TV Show,Wednesday,Tim Burton,Jenna Ortega,USA,2022,TV-14,1 Season,Fantasy
+TV Show,Dark,Baran bo Odar,Louis Hofmann,Germany,2017,TV-MA,3 Seasons,Sci-Fi
+TV Show,Squid Game,Hwang Dong-hyuk,Lee Jung-jae,South Korea,2021,TV-MA,1 Season,Thriller
+Movie,Jawan,Atlee,Shah Rukh Khan,India,2023,UA,169 min,Action
+Movie,Pathaan,Siddharth Anand,Shah Rukh Khan,India,2023,UA,146 min,Action
+Movie,Drishyam,Jeethu Joseph,Ajay Devgn,India,2015,UA,163 min,Crime
+Movie,PK,Rajkumar Hirani,Aamir Khan,India,2014,UA,153 min,Comedy
+Movie,3 Idiots,Rajkumar Hirani,Aamir Khan,India,2009,U/A,170 min,Comedy
+Movie,Zindagi Na Milegi Dobara,Zoya Akhtar,Hrithik Roshan,India,2011,UA,155 min,Drama
+Movie,Chhichhore,Nitesh Tiwari,Sushant Singh Rajput,India,2019,UA,143 min,Comedy
+Movie,Andhadhun,Sriram Raghavan,Ayushmann Khurrana,India,2018,UA,139 min,Thriller
+Movie,Stree,Amar Kaushik,Rajkummar Rao,India,2018,UA,128 min,Horror
+Movie,Bhool Bhulaiyaa,Priyadarshan,Akshay Kumar,India,2007,UA,159 min,Horror
+Movie,War,Siddharth Anand,Hrithik Roshan,India,2019,UA,154 min,Action
+Movie,Article 15,Anubhav Sinha,Ayushmann Khurrana,India,2019,UA,130 min,Drama
+Movie,Queen,Vikas Bahl,Kangana Ranaut,India,2014,UA,146 min,Comedy
+Movie,Tumbbad,Rahi Anil Barve,Sohum Shah,India,2018,A,104 min,Horror
+Movie,Shershaah,Vishnuvardhan,Sidharth Malhotra,India,2021,UA,135 min,War
+TV Show,The Family Man,Raj Nidimoru,Manoj Bajpayee,India,2019,TV-MA,2 Seasons,Thriller
+TV Show,Mirzapur,Karan Anshuman,Pankaj Tripathi,India,2018,TV-MA,3 Seasons,Crime
+TV Show,Panchayat,Deepak Kumar Mishra,Jitendra Kumar,India,2020,TV-14,3 Seasons,Comedy
+TV Show,Kota Factory,Raghav Subbu,Jitendra Kumar,India,2019,TV-14,3 Seasons,Drama
+TV Show,Aspirants,Deepak Kumar Mishra,Abhilash Sharma,India,2021,TV-14,2 Seasons,Drama
+TV Show,The Boys,Eric Kripke,Jack Quaid,USA,2019,TV-MA,4 Seasons,Action
+TV Show,Peaky Blinders,Steven Knight,Cillian Murphy,UK,2013,TV-MA,6 Seasons,Crime
+TV Show,Lucifer,Tom Kapinos,Tom Ellis,USA,2016,TV-14,6 Seasons,Fantasy
+TV Show,You,Greg Berlanti,Penn Badgley,USA,2018,TV-MA,4 Seasons,Crime
+TV Show,Black Mirror,Charlie Brooker,Daniel Lapaine,UK,2011,TV-MA,6 Seasons,Sci-Fi
+TV Show,The Witcher,Lauren Schmidt Hissrich,Henry Cavill,USA,2019,TV-MA,3 Seasons,Fantasy
+TV Show,Breaking Bad,Vince Gilligan,Bryan Cranston,USA,2008,TV-MA,5 Seasons,Crime
+TV Show,The Office,Greg Daniels,Steve Carell,USA,2005,TV-14,9 Seasons,Comedy
+TV Show,Friends,David Crane,Jennifer Aniston,USA,1994,TV-14,10 Seasons,Comedy
+TV Show,The Crown,Peter Morgan,Claire Foy,UK,2016,TV-MA,6 Seasons,Drama
+TV Show,Game of Thrones,David Benioff,Peter Dinklage,USA,2011,TV-MA,8 Seasons,Fantasy
+TV Show,House of the Dragon,Ryan Condal,Paddy Considine,USA,2022,TV-MA,2 Seasons,Fantasy
+TV Show,Vikings,Michael Hirst,Travis Fimmel,Canada,2013,TV-14,6 Seasons,Historical
+TV Show,The Last Kingdom,Stephen Butchard,Alexander Dreymon,UK,2015,TV-MA,5 Seasons,Historical
+TV Show,Spartacus,Steven S. DeKnight,Andy Whitfield,USA,2010,TV-MA,3 Seasons,Historical
+TV Show,Vikings Valhalla,Jeb Stuart,Sam Corlett,USA,2022,TV-MA,3 Seasons,Historical
+TV Show,The Witcher,Lauren Schmidt Hissrich,Henry Cavill,USA,2019,TV-MA,3 Seasons,Fantasy
+TV Show,The Wheel of Time,Rafe Judkins,Rosamund Pike,USA,2021,TV-14,3 Seasons,Fantasy
+TV Show,The Rings of Power,J. D. Payne,Morfydd Clark,USA,2022,TV-14,2 Seasons,Fantasy
+TV Show,Merlin,Jake Michie,Colin Morgan,UK,2008,TV-PG,5 Seasons,Fantasy
+Movie,The Fault in Our Stars,Josh Boone,Shailene Woodley,USA,2014,PG-13,126 min,Romance
+Movie,La La Land,Damien Chazelle,Ryan Gosling,USA,2016,PG-13,128 min,Romance
+Movie,Titanic,James Cameron,Leonardo DiCaprio,USA,1997,PG-13,195 min,Romance
+Movie,The Notebook,Nick Cassavetes,Ryan Gosling,USA,2004,PG-13,123 min,Romance
+Movie,Me Before You,Thea Sharrock,Emilia Clarke,UK,2016,PG-13,110 min,Romance
+Movie,About Time,Richard Curtis,Domhnall Gleeson,UK,2013,R,123 min,Romance
+Movie,To All the Boys I've Loved Before,Susan Johnson,Lana Condor,USA,2018,PG-13,99 min,Romance
+Movie,Love at First Sight,Vanessa Caswill,Haley Lu Richardson,USA,2023,PG-13,91 min,Romance
+Movie,Five Feet Apart,Justin Baldoni,Cole Sprouse,USA,2019,PG-13,116 min,Romance
+Movie,Dear John,Lasse Hallstrom,Channing Tatum,USA,2010,PG-13,108 min,Romance
+Movie,The Vow,Michael Sucsy,Rachel McAdams,USA,2012,PG-13,104 min,Romance
+Movie,Before Sunrise,Richard Linklater,Ethan Hawke,USA,1995,R,101 min,Romance
+Movie,Jab We Met,Imtiaz Ali,Shahid Kapoor,India,2007,UA,138 min,Romance
+Movie,Rockstar,Imtiaz Ali,Ranbir Kapoor,India,2011,UA,159 min,Romance
+Movie,Tamasha,Imtiaz Ali,Ranbir Kapoor,India,2015,UA,139 min,Romance
+Movie,Ae Dil Hai Mushkil,Karan Johar,Ranbir Kapoor,India,2016,UA,158 min,Romance
+Movie,Yeh Jawaani Hai Deewani,Ayan Mukerji,Ranbir Kapoor,India,2013,UA,160 min,Romance
+Movie,Aashiqui 2,Mohit Suri,Aditya Roy Kapur,India,2013,UA,132 min,Romance
+Movie,Kal Ho Naa Ho,Nikkhil Advani,Shah Rukh Khan,India,2003,UA,186 min,Romance
+Movie,Veer-Zaara,Yash Chopra,Shah Rukh Khan,India,2004,U,192 min,Romance
+Movie,Rehnaa Hai Terre Dil Mein,Gautham Vasudev Menon,R Madhavan,India,2001,U,168 min,Romance
+Movie,Barfi!,Anurag Basu,Ranbir Kapoor,India,2012,UA,151 min,Romance
+Movie,Sanam Teri Kasam,Radhika Rao,Harshvardhan Rane,India,2016,UA,154 min,Romance
+Movie,Sita Ramam,Hanu Raghavapudi,Dulquer Salmaan,India,2022,UA,163 min,Romance
+Movie,Rocky Aur Rani Kii Prem Kahaani,Karan Johar,Ranveer Singh,India,2023,UA,168 min,Romance
+Movie,Laila Majnu,Sajid Ali,Avinash Tiwary,India,2018,UA,135 min,Romance
+Movie,Love Aaj Kal,Imtiaz Ali,Saif Ali Khan,India,2009,UA,128 min,Romance
+Movie,Jab We Met,Imtiaz Ali,Shahid Kapoor,India,2007,UA,138 min,Romance
+Movie,Rockstar,Imtiaz Ali,Ranbir Kapoor,India,2011,UA,159 min,Romance
+Movie,Tamasha,Imtiaz Ali,Ranbir Kapoor,India,2015,UA,139 min,Romance
+Movie,Ae Dil Hai Mushkil,Karan Johar,Ranbir Kapoor,India,2016,UA,158 min,Romance
+Movie,Yeh Jawaani Hai Deewani,Ayan Mukerji,Ranbir Kapoor,India,2013,UA,160 min,Romance
+Movie,Aashiqui 2,Mohit Suri,Aditya Roy Kapur,India,2013,UA,132 min,Romance
+Movie,Kal Ho Naa Ho,Nikkhil Advani,Shah Rukh Khan,India,2003,UA,186 min,Romance
+Movie,Veer-Zaara,Yash Chopra,Shah Rukh Khan,India,2004,U,192 min,Romance
+Movie,Rehnaa Hai Terre Dil Mein,Gautham Vasudev Menon,R Madhavan,India,2001,U,168 min,Romance
+Movie,Barfi!,Anurag Basu,Ranbir Kapoor,India,2012,UA,151 min,Romance
+Movie,Sanam Teri Kasam,Radhika Rao,Harshvardhan Rane,India,2016,UA,154 min,Romance
+Movie,Sita Ramam,Hanu Raghavapudi,Dulquer Salmaan,India,2022,UA,163 min,Romance
+Movie,Rocky Aur Rani Kii Prem Kahaani,Karan Johar,Ranveer Singh,India,2023,UA,168 min,Romance
+Movie,Laila Majnu,Sajid Ali,Avinash Tiwary,India,2018,UA,135 min,Romance
+Movie,Love Aaj Kal,Imtiaz Ali,Saif Ali Khan,India,2009,UA,128 min,Romance
+TV Show,Permanent Roommates,The Viral Fever,Sumeet Vyas,India,2014,TV-14,2 Seasons,Romance
+TV Show,Little Things,Sameer Saxena,Mithila Palkar,India,2016,TV-14,4 Seasons,Romance
+TV Show,Flames,The Timeliners,Ritvik Sahore,India,2018,TV-14,4 Seasons,Romance
+TV Show,Broken But Beautiful,Ekta Kapoor,Vikrant Massey,India,2018,TV-14,3 Seasons,Romance
+TV Show,College Romance,The Viral Fever,Gagan Arora,India,2018,TV-14,4 Seasons,Romance
+TV Show,Baarish,Ekta Kapoor,Asha Negi,India,2019,TV-14,2 Seasons,Romance
+TV Show,Mismatched,Akarsh Khurana,Prajakta Koli,India,2020,TV-14,3 Seasons,Romance
+TV Show,Feels Like Ishq,Ruchika Oberoi,Radhika Madan,India,2021,TV-14,1 Season,Romance
+TV Show,The Broken News,Vaibhav More,Sonnalli Seygall,India,2022,TV-14,2 Seasons,Drama
+TV Show,Half CA,Pratish Mehta,Ahsaan Channa,India,2022,TV-14,2 Seasons,Romance
+TV Show,The Romantics,Smriti Mundhra,Aditya Chopra,India,2023,TV-14,1 Season,Romance
+TV Show,Heeramandi,Sanjay Leela Bhansali,Manisha Koirala,India,2024,TV-MA,1 Season,Drama
